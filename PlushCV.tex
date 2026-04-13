@@ -1,0 +1,273 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% PlushCV - One Page Two Column Resume
+% LaTeX Template
+% Version 1.0 (11/28/2021)
+%
+% Author:
+% Shubham Mazumder (http://mazumder.me)
+%
+% Hacked together from:
+% https://github.com/deedydas/Deedy-Resume
+%
+% IMPORTANT: THIS TEMPLATE NEEDS TO BE COMPILED WITH XeLaTeX
+%
+% 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% 
+% TODO:
+% 1. Figure out a smoother way for the document to flow onto the next page.
+% 3. Add more icon options 
+% 4. Fix hacky left alignment on contact line
+% 5. Remove Hacky fix for awkward extra vertical space
+% 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% CHANGELOG:
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% Known Issues:
+% 1. Overflows onto second page if any column's contents are more than the vertical limit.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%Icons:
+%%Main: https://icons8.com/icons/carbon-copy
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[]{plushcv}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%     TITLE NAME
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\namesection{Tirth}{Patel}{Senior Software Engineer}{\contactline{\href{https://tirthnp.github.io}{tirthnp.github.io}}{\href{https://www.github.com/tirthnp}{tirthnp}}{\href{https://www.linkedin.com/in/tirth18/}{tirth18}}{\href{mailto:tnpatel@mun.ca}{tirthnp@live.com}}{\href{tel:+17093253822}{+1(709)-325-3822}}}
+
+% \namesection{Firstname}{Lastname}{Full Stack Software Engineer}{\contactline{\href{https://www.mazumder.me}{mazumder.me}}{\href{https://www.github.com/sansquoi}{sansquoi}}{\href{https://www.linkedin.com/mazumders}{mazumders}}{\href{mailto:shubham.mazumder@gmail.com}{first.last@email.com}}{\href{tel:+1999999999}{9999999999}}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%     COLUMN ONE
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{minipage}[t]{0.70\textwidth} 
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     EXPERIENCE
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Experience}
+\runsubsection{Nasdaq Verafin}
+\descript{| Senior Software Developer}
+\location{May 2022 – Current | St John's, Canada}
+\vspace{\topsep} % Hacky fix for awkward extra vertical space
+\begin{tightemize}
+\sectionsep
+\item Developed full-stack FINTRAC reports. Managed data cleaning with PostgreSQL and built visualizations with Marionette.js.
+\item Shipped \textit{Entity Research} on the Copilot team, a generative-AI feature using LLMs to accelerate investigator workflows. \href{https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-enhance-global-market-surveillance-offering-generative-ai}{\textcolor{title}{Announced publicly by Nasdaq}}.
+\item Built AWS Lambda functions and Step Functions using Terraform to connect with AWS Bedrock.
+\item Automated tasks to reduce manual work for banking workflows.
+\item Supported customer queries and maintained smooth operations.
+\end{tightemize}
+\sectionsep
+
+\runsubsection{Radient360}
+\descript{| Software Developer }
+\location{January 2020 – April 2022 | St John's, Canada}
+\begin{tightemize}
+\sectionsep
+\item Contributed to SaaS cloud product design.
+\item Developed data models for periodic ingestion.
+\item Enhanced a low-code framework for customer front-ends.
+\item Built an internal language that compiles into JavaScript, MongoDB, and Cypher queries.
+\item Enabled offline functionality in Chromium browsers with periodic data sync.
+\end{tightemize}
+\sectionsep
+
+\runsubsection{QualiTeas}
+\descript{| Software Developer (Internship) }
+\location{July 2019 – October 2019 | St John's, Canada}
+\begin{tightemize}
+\sectionsep
+\item Created a Full Stack CRUD (Create Read Update Delete) application to save results of Raman Spectroscopy Spectrum.
+\item Annotate the spectrum for the substance present using the collected and imported data.
+\end{tightemize}
+\sectionsep
+
+\runsubsection{Safetynl}
+\descript{| Software Developer (Internship) }
+\location{April 2019 – August 2019 | St John's, Canada}
+\begin{tightemize}
+\sectionsep
+\item Prototype a traffic simulator using Unity.
+\item Assisting with automation of excel tasks using Python scripts.
+\item Digitizing various manual process like tracking driving classes administered by driving instructors at various locations
+\end{tightemize}
+\sectionsep
+
+\runsubsection{Memorial University (Education Department)}
+\descript{| Research Assistant }
+\location{September 2017 – April 2018 | St John's, Canada}
+\begin{tightemize}
+\sectionsep
+\item Understanding Ethical Compliance by completing online simulations/modules or surveys (CORE 2 Certificate Received).
+\item Conducting research and literature analysis related to various educational techniques.
+\end{tightemize}
+\sectionsep
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Projects
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Projects}
+
+\runsubsection{Various Open Source Contributions}
+\descript{| Github}
+\location{Ongoing}
+\begin{tightemize}
+\item Contributing to Open Source Projects
+\item Highlighted projects : Foundry, Foundry Book, etc
+\end{tightemize}
+\sectionsep
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     AWARDS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \section{Awards} 
+% \begin{tabular}{rll}
+% 2020	     & Finalist & Lorem Ipsum\\
+% 2018	     & $2^{nd}$ & Dolor Sit Amet\\
+% 2015	     & Finalist  & Cras posuere\\
+% \\
+% \end{tabular}
+% \sectionsep
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+%     COLUMN TWO
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\end{minipage} 
+\hfill
+\begin{minipage}[t]{0.25\textwidth} 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     SKILLS
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Skills}
+\subsection{Programming}
+\sectionsep
+\location{Proficient:}
+CQL (Neo4j) \textbullet{} JavaScript \textbullet{} Python \textbullet{} SQL \textbullet{} CSS \textbullet{} HTML \\
+\sectionsep
+\location{Experienced:}
+Java \textbullet{} C\# \textbullet{}  C++ \textbullet{} PostgreSQL \\
+\sectionsep
+\location{Familiar:}
+Shell \textbullet{} Solidity \textbullet{} Rust \textbullet{} \LaTeX\ \\
+\sectionsep
+\sectionsep
+\subsection{Libraries/Frameworks}
+\sectionsep
+Node.js \textbullet{} React \textbullet{} Redux \textbullet{} NextJS \\
+\sectionsep
+\sectionsep
+\subsection{Tools/Platforms}
+\sectionsep
+Git \textbullet{} Foundry \textbullet{} Docker \\
+
+\sectionsep
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     EDUCATION
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Education} 
+\subsection{Memorial University of Newfoundland}
+\descript{Bachelor's in Computer Science
+\\ Minor in Economics}
+\location{Jan 2017 - December 2020 | St John's, Canada}
+\location{ Cum. GPA: 3.3 / 4.0 }
+
+\sectionsep
+\subsection{JG International School}
+\descript{International Baccalaureate Diploma}
+\location{May 2014 - May 2016 | St John's, Canada}
+
+\sectionsep
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %     REFERENCES
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% \section{References} 
+% \href{https://www.linkedin.com/company/john-doe/}{\textbf{John Doe}, Senior Software Developer, Tyrell Corp}
+% \begingroup
+% \setbox0=\hbox{
+% \includegraphics[scale=0.1,trim={0 1cm 0cm 0cm}]{icons/main/mail.png}\hspace{0.3cm} john.doe@email.com
+% }
+% \parbox{\wd0}{\box0}
+% \endgroup
+% \begingroup
+% \setbox0=\hbox{
+% \includegraphics[scale=0.1,trim={0 1.25cm -0.4cm 0cm}]{icons/main/phone.png}\hspace{0.3cm}+19999999999
+% }
+% \parbox{\wd0}{\box0}\endgroup
+% \\
+% \sectionsep
+% \href{https://www.linkedin.com/company/john-doe/}{\textbf{Jane Doe}}, Senior Software Developer, Primatech 
+% \\
+% \begingroup
+% \setbox0=\hbox{
+% \includegraphics[scale=0.1,trim={0 1cm 0cm 0cm}]{icons/main/mail.png}\hspace{0.3cm} jane.doe@email.com
+% }
+% \parbox{\wd0}{\box0}
+% \endgroup
+% \begingroup
+% \setbox0=\hbox{
+% \includegraphics[scale=0.1,trim={0 1.25cm -0.4cm 0cm}]{icons/main/phone.png}\hspace{0.3cm}+19999999999
+% }
+% \parbox{\wd0}{\box0}\endgroup
+% \\
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     COURSEWORK
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\section{Coursework}
+
+% \subsection{Graduate}
+% Graduate Algorithms \textbullet{}\\ 
+% Advanced Computer Architecture \textbullet{}\\ 
+% Operating Systems \textbullet{}\\ 
+% Artificial Intelligence \textbullet{}\\
+% Visualization For Scientific Data \\
+% \sectionsep
+
+% \subsection{Undergraduate}
+
+Object Oriented Programming \\
+Data Struct \& Algo \\
+Computer Architecture \\
+Software Engineering \\
+Computer Networking \\
+Nature Inspired Computing \\
+Theory of Computation and Algorithms \\
+Machine Learning \\
+Database Systems \\
+Game Programming \\
+Econometrics \\
+
+\end{minipage} 
+\end{document}  \documentclass[]{article}
+
